@@ -1,0 +1,1 @@
+create a  a system to manage bank accounts, allowinng users to create accounts/ deposit accounts/ withdraw money, check balances and transfer funds
