@@ -1,17 +1,16 @@
 package za.co.mudzanani2001;
-
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        // Create a BankAccount object
+        BankAccount account = new BankAccount("mudzanani ndivho","15559", 1000.0);
+        System.out.println("Current balance: " + account.checkBalance()); // Check balance
+        account.deposit(4000.0); // Deposit money
+        account.withdraw(3000.0); // Withdraw money
+        System.out.println("Current balance: " + account.checkBalance()); // Check balance
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        // Create a SavingsAccount object
+        SavingAccount savings = new SavingAccount("mukwevho rotondwa","15558", 2000.0, 5.0);
+        savings.applyInterest(); // Apply interest
+        System.out.println("Savings account balance: " + savings.checkBalance()); // Check balance
     }
 }
